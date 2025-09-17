@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Train Ticket Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        
+        <h1 >
+           TrackNBook
+        </h1>
+        <nav>
+            <a href="login.html">Login</a>
+            <a href="detials.html">Train Detials</a>
+            <a href="seats.html">Seat Selection</a>
+            <a href="payment.html">Payment</a>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="payment-box">
+            <h2>Payment Information</h2>
+            <form>
+                <label style="font-size: 18px ; font-weight:600;"> Select Payment Method</label>
+                <select class="option" required>
+                    <option value="" selected disable hidden>--choose--</option>
+                    <option>UPI</option>
+                    <option>Net Banking</option>
+                    <option>Wallet</option>
+                    <option>Cash on counter</option>
+                </select>
+                <label style="font-size: 18px ; font-weight:600;" > UIP / Bank / Wallet ID </label>
+                <input type="text"  class="option" placeholder="Enter your ID / Account" required>
+
+                <button class="btn" type="submit">Pay Now</button>
+            </form>
+        
+       
+            <div class="summary-box">
+                <h3>Journey Summary</h3>
+                <p><strong>From:</strong>Delhi</p>
+                <p><strong>To:</strong>Mumbai</p>
+                <p><strong>Date:</strong>20 Aug 2025</p>
+                <p><strong>Passenger:</strong>2</p>
+                <hr>
+                <p><strong> Total Fare:</strong> ₹2,250</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Train Booking. All Rights Reserved.</p>
+    </footer>
+    
+</body>
+</html>
